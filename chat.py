@@ -1,4 +1,4 @@
-from app.llm.ollama_client import generate_response
+from app.rag.pipeline import answer_question
 
 history = []
 
@@ -14,7 +14,7 @@ while True:
         break
 
     try:
-        answer = generate_response(question, history=history)
+        answer = answer_question(question, history=history[-6:])
     except RuntimeError as error:
         print(f"\nError: {error}")
         continue

@@ -1,0 +1,44 @@
+Source: https://www.aparinnosys.com/
+
+## About Apar Innosys
+Apar Innosys LLP is a provider of information technology and consulting services, with a focus on IoT solutions and data. It helps companies build digital businesses.
+Apar Innosys is part of the Apar Group, a billion dollar industrial conglomerate, and is managed by Basil Partners, a technology venture fund.
+It is headquartered in Singapore, with operations in 6 countries and development centres in Singapore, Japan, Malaysia and India.
+It provides technology consulting, software development and outsourcing services.
+
+## Enterprise Solutions
+Deployment of hardware, software, mobile apps, cloud hosting, IT infrastructure and support, company-wide.
+
+## Internet of Things (IoT)
+Apar Innosys covers IoT projects from concept validation to end-to-end solutions, including platforms and AI processors.
+Logistics: collecting and processing field data for logistics and fleet management.
+Manufacturing: handling large volumes of sensor data, such as power consumption data, to help save costs.
+Environmental monitoring: monitoring power, temperature, door status and more across installations such as elevators, ATMs and communication towers.
+
+## Analytics, Big Data and AI
+Big data processing and AI tools, combining real-time sensor data with environmental data to provide insights to stakeholders.
+
+## Application Development
+Applications for the web and devices across many domains, including modernising applications and integrating multiple applications.
+
+## Infrastructure Services
+Cloud hosting: planning, commissioning and managing scalable, highly available cloud hosting.
+Managed services: 24x7 management of large and scattered installations, including automated monitoring and call centres.
+Service desk: setting up service desks, from a few voice seats to video-wall service desks.
+Support: application packaging, DevOps, enterprise mobility, database management and application management.
+
+## Testing and Automation
+Device testing: display, audio, docking station, Bluetooth, HDD, backup and recovery, and Thunderbolt device validation.
+Software testing: manual, functional, compatibility, performance, stress, regression, website and automated testing, including white-box, black-box and grey-box testing.
+Test automation: building and using a variety of test automation tools.
+
+## Governance and Security
+Cyber security: assessing an organisation's security posture and remediating cyber threats.
+Intrusion and hacking: detecting traces of intrusions into computer systems.
+Information security management (ISMS): protecting businesses from data breaches and service disruption.
+Vulnerability and risk assessment: identifying and measuring security risks, setting policies, implementing security systems, training users and monitoring results.
+
+## Contact
+Email: info@aparinnosys.com
+Singapore office: #08-03 SGX Centre 2, 4 Shenton Way, Singapore 068807
+India office: North Gate, No 11/1, First Floor, NP Developed Industrial Estate, Thiru Vi Ka Industrial Estate, Ekkatuthangal, Chennai - 600 032
