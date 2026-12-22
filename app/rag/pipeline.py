@@ -5,6 +5,8 @@ from app.rag.vector_store import search
 # How much further than the best match a section may be and still be used
 MAX_GAP = 0.15
 
+OFF_TOPIC_REPLY = "I can only help with questions about APAR INNOSYS."
+
 
 def answer_question(question: str, history: list | None = None) -> str:
     """
@@ -27,11 +29,16 @@ def answer_question(question: str, history: list | None = None) -> str:
         f"{SYSTEM_PROMPT}\n\n"
         "VERIFIED COMPANY INFORMATION:\n"
         f"{context}\n\n"
-        "The information above is verified and you should use it to answer. "
-        "Use only the parts that answer the question. "
-        "Copy addresses, emails and names exactly. "
-        "Only if the answer is not there, say you don't have that information "
-        "and suggest emailing info@aparinnosys.com."
+        "Rules:\n"
+        "1. Use the verified information above to answer. "
+        "Copy addresses, emails and names exactly.\n"
+        "2. If the question is about APAR INNOSYS but the answer is not above, "
+        "say you don't have that information and suggest emailing "
+        "info@aparinnosys.com.\n"
+        "3. If the question is about anything else, such as sport, poems or "
+        f"general knowledge, reply only with: {OFF_TOPIC_REPLY} "
+        "Never offer to help with other topics.\n"
+        "4. When you can answer, do not add disclaimers."
     )
 
     return generate_response(question, system_prompt=system_prompt, history=history)

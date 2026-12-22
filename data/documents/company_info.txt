@@ -42,3 +42,12 @@ Vulnerability and risk assessment: identifying and measuring security risks, set
 Email: info@aparinnosys.com
 Singapore office: #08-03 SGX Centre 2, 4 Shenton Way, Singapore 068807
 India office: North Gate, No 11/1, First Floor, NP Developed Industrial Estate, Thiru Vi Ka Industrial Estate, Ekkatuthangal, Chennai - 600 032
+## Our Services (overview of all services)
+Apar Innosys offers these services:
+1. Enterprise Solutions: hardware, software, mobile apps, cloud hosting and IT infrastructure.
+2. Internet of Things (IoT): for factories and manufacturing, logistics and environmental monitoring.
+3. Analytics, Big Data and AI.
+4. Application Development: web and device applications.
+5. Infrastructure Services: cloud hosting, managed services, service desk and support.
+6. Testing and Automation: device testing, software testing and test automation.
+7. Governance and Security: cyber security, intrusion detection, ISMS and risk assessment.

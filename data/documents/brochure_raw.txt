@@ -1,0 +1,252 @@
+2018
+Business Solution
+It is a crime, according to us, to not innovate or to 
+deliver what is just enough.
+
+About us
+All about Innovation, People and Technology
+Apar Innosys is a leading provider of information technology 
+and consulting services and dedicated to helping the world’s 
+leading companies build stronger, new age, digital busi-
+nesses.
+Today’s customers and employees are expecting a new 
+style of commerce, content and collaboration that’s social-, 
+mobile-, analytics-, and cloud-enabled. They’re looking for 
+the same anytime, anywhere, and any-device convenience 
+across applications. Traditional business processes, busi-
+ness models and even entire industries are being disrupted 
+as products and services become ever-more digitized. This 
+trend is placing new requirements and burdens on the 
+corporation in terms of being able to collect, manage and 
+interpret this information to support effective business 
+decision-making.
+Apar Innosys expertise helps corporations in deployment of 
+SMAC-enabled applications and infrastructure with attention 
+to three key areas: developing core skills around supporting 
+the new work style of their customers and employees, 
+understanding how to assess business processes for digital 
+transformation, and, finally, addressing the upcoming infor-
+mation inflection point. Our teams accomplish this not only 
+by dealing with the sheer scale and velocity of our custom-
+ers’ data streams by focusing on retooling the infrastructure 
+and developing intelligent analytics to make smart decisions 
+related to this information in addition to routine transaction 
+processing.
+
+
+More About apar innosys...
+Apar Innosys is a part of the Apar Group, a billion dollar industrial conglomerate and 
+managed by Basil Partners, a successful technology venture fund.
+Technology Consulting
+Headquartered in Singapore we partner with the IT 
+industry to provide comprehensive cutting edge tech-
+nology and business solutions. We aims to be a 
+premier international software services and solutions 
+company by providing the best value to clients, 
+employees and associates in an honest, open and 
+ethical environment.
+Apar Innosys is one of Asia Pacific’s leading organiza-
+tions, providing technology consulting, software devel-
+opment and outsourcing services, with operations in 6 
+countries and development centers in Singapore, 
+Japan, Malaysia and India.
+Apar Innosys combines a passion for client satisfac-
+tion, deep industry and technology expertise and a 
+global workforce delivering values.
+
+Enterprise Solutions
+For solutions that need deployment of 
+hardware, software, mobile apps, 
+cloud hosting, IT infrastructure and 
+Support; company-wide, call us.
+IoT, Big Data and AI
+Combining real-time sensor data with 
+environmental data we provide intelligence 
+of higher order to all the stakeholders in 
+the ecosystem.
+Testing
+We perform device validation like display 
+test, audio test, Docking Stations, Blue-
+tooth devices, HDD, Backup and Recov-
+ery, and Thunderbolt devices.
+Application
+Planning to modernize your applica-
+tions? Stuck against a complex prob-
+lem? Need to integrate multiple and 
+scattered applications? Let us know.
+Discover the Great Ideas
+
+
+INTERNET OF THINGS
+We cover the entire spectrum of 
+IoT projects, from concept valida-
+tion to providing an end-to-end 
+IoT solution, including patforms 
+and AI processors.
+ANALYTICS AND AI
+Big Data implies data analytics 
+and data analytics implies AI 
+processing. Bring to your domain 
+the power of Big data processing 
+with AI tools.
+INFRASTRUCTURE
+For a competitive edge, a robust, 
+agile, always-available IT infra-
+structure in necessary to meet 
+rapid growth in applications, 
+platforms and new devices
+GOVERNANCE AND SECURITY
+When your project is one of 
+Governance and implied security, 
+you are best advised to talk to 
+us. We can lead you in the right 
+direction and save on costs.
+TESTING
+Across decades, we have esta-
+bished ourselves as leaders in 
+product testing using and build-
+ing a variety of test automation 
+tools.
+APPLICATION DEVELOPMENT
+Applications for the web, for 
+devices and for a wide range of 
+domains. This is one of our spe-
+cialities. Scalable
+OUR 
+SOLUTIONS
+Most of our solutions are brewed with fresh 
+ideas.
+
+Logistics and /f_leet management is all about 
+collecting numerous /f_ield parameters and 
+processing them along with peripheral and 
+ambient data to arrive at conclusions on 
+what needs to be done to gear up the /f_leet 
+and its cargo. Our IoT solution can neatly 
+cater here.
+Logistics
+Monitoring environmental parameters, both 
+natural and arti/f_icial, like power, temperature, 
+door status, etc. also is a complec process 
+governing large and scattered installations 
+like elevators, ATMs and communicaion 
+towers. Our IoT solution handles this large 
+and complex data to produce action outputs.
+Environmental Monitoring
+Manufacturing facilities invariably generate a 
+lot of sensor data that cannot be handled by 
+humans or traditional computer systems. For 
+instance, power consumption data will come 
+from thousands of places and it is a tough 
+question on how this data can be used to 
+save costs.
+Manufacturing
+Leave it to us to plan, commission and 
+manage cloud hostings where scalability and 
+availability cannot be compromised. Working 
+with the best of service providers we ca get 
+you going nefore you even realize it. We will 
+stick to your costs and conditions.
+Cloud Hosting
+Starting from just a few voice-in seats to 
+complex video-wall /f_itted service desks, we 
+can set up all kinds of Service Desks to suit 
+your requirements and budget. After a 
+detailed study of your requirements we will 
+propose to you the most optimal solution to 
+go with your terms.
+Service Desk
+Do you have large and scattered installations 
+that need to be managed on a 24 x 7 basis? 
+We can not only equip these sites with 
+automated monitoring and control tools but 
+can also manage them on you behalf. Setting 
+up call centers, manning and runing them 
+will all be our responsibility.
+Managed Services
+OUR 
+SERVICES
+
+Application Packaging, Develop-
+ment-Test-Acceptance-Production, DevOps, 
+Enterprise Mobility, Database Management 
+and Application Management are some of 
+the services we render. Inadequate monitor-
+ing and tracking tools and lack of expertise 
+make it diﬃcult to eﬀectively manage busi-
+ness-critical applications.
+Support
+We do static and dynamic testing and also 
+box testing like White-box, Black-box and 
+Grey-box testing. Testing levels include Unit, 
+Component interface, System and Opera-
+tional acceptance testing. We use Tradition-
+al waterfall development model as well as 
+Agile or Extreme development model
+Software Testing
+Cyber risk features among the top business 
+risks for most organizations, requiring them 
+to adapt to the ever evolving threat land-
+scape proactively. Innosys cyber security 
+consulting practice helps organizations 
+assess their security posture and remediate 
+potential cyber threats.
+Cyber Security
+We are equipped to perform a wide range of 
+testing including Manual Testing, Functional 
+Testing, Compatibility Testing, Performance 
+Testing, Stress testing, Regression Testing, 
+Website Testing, Automated Testing. A large 
+dedicated test team is available across sever-
+al countries.
+Device Testing
+INSPINIA Admin Theme is a premium admin 
+dashboard template with /f_lat design concept. 
+It is fully responsive admin dashboard tem-
+plate built with Bootstrap 3+ Framework, 
+HTML5 and CSS3, Media query. It has a huge 
+collection of reusable UI components and 
+integrated with.
+Test Automation
+Intrusions into computer systems are real 
+threats to businesses, especially loss of 
+sensitive data like commercial tenders, 
+customer data /f_iles, drawings, models, 
+diagrams and e-mails. Intrusions often leave 
+traces that we can detect, just like in any 
+other crime.
+Intrusion and Hacking
+We identify and measure information securi-
+ty risks in your organization. We /f_irst identify 
+the steps to a Secure Organization, de/f_ine a 
+strategy, establish security policies, imple-
+ment a security system, create awareness 
+amongst users and /f_inally monitor results
+Risk Assessment
+Innosys information security services protect 
+your business from data breaches, negative 
+publicity, damaged credibility and disrup-
+tion of services. We deliver world-class 
+oﬀerings, security knowledge and experi-
+ence to provide you with comprehensive 
+information security.
+ISMS
+
+We are always listening, our ears to the ground, to understand your needs 
+better and to learn from you. Feel free to share with us, your opinions, 
+concerns or your appreciation of our work. We will feel delighted.
+Apar Innosys LLP
+Singapore
+Jackson Square, Block C
+02-36/37 #11 Lor 3
+Toa Payoh, 
+Singapore 319579
+P: +65 6909 2960
+info@aparinnosys.com www.aparinnosys.com
+India
+153/82 High Gate Building, 
+Level 7 Santhome High Road, 
+MRC Nagar, 
+Chennai - 600028
+P: +65 6492 9472
+© 2018 Apar Innosys
