@@ -11,7 +11,11 @@ def answer_question(question: str, history: list | None = None) -> str:
     Answer a question using the most relevant company information.
     """
 
-    results = search(question)
+    # Follow-ups like "and the other one?" need the previous question to make sense
+    previous = [m["content"] for m in history or [] if m["role"] == "user"]
+    search_query = " ".join(previous[-1:] + [question])
+
+    results = search(search_query)
     best = results[0]["distance"]
     results = [r for r in results if r["distance"] <= best + MAX_GAP]
 
